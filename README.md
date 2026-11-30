@@ -1,1 +1,1 @@
-# necomonicon.github.io
+alterasimp.github.io/neconomicon
